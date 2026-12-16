@@ -4,7 +4,7 @@ App gratuita para Windows que te ayuda a aprender vocabulario en inglés: en cua
 
 ## ⬇️ Descargar
 
-👉 **[Descargar la última versión](../../releases/latest)**: baja el archivo **SnapVoca.zip** (unos 520 MB).
+👉 **[Descargar la última versión](../../releases/latest)**: baja el archivo **SnapVoca.zip** (unos 390 MB).
 
 Necesitas **Windows 10 u 11 de 64 bits**.
 
@@ -29,6 +29,8 @@ Baja el nuevo SnapVoca.zip, borra la carpeta vieja del programa y descomprime la
 - **Prácticas** con tus palabras, packs de las 1000 palabras más usadas y packs temáticos: phrasal verbs, collocations, verbos irregulares…
 - **Examen de nivel** para saltarte lo que ya sabes.
 - **Funciona sin Internet:** diccionario, voces naturales y traducción de frases.
+- **Tres paletas de colores** (Lavanda serena, Cálida nocturna y Clara pastel), elígelas en Perfil → Fondos.
+- **Ligera:** usa unos 150 MB de memoria mientras espera en la bandeja.
 
 ## Problemas comunes
 
